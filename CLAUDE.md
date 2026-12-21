@@ -124,7 +124,7 @@ npx wrangler deploy       # manual one-off (normally CI handles this)
 - **Workers.dev preview URL**: <https://brandon-behring-ssm-foundations.brandon-m-behring.workers.dev>.
 - **First-deploy audit**: [`audits/2026-05-26_first-deploy.md`](audits/2026-05-26_first-deploy.md) — full Phase 1c decisions matrix + findings (including the latent `references.json` gap that drove the `ci:validate` script convention, since superseded by the `prevalidate` hook).
 
-**Deployment URL convention**: each book/project under `brandon-behring.dev` follows the per-project-subdomain pattern. See [the Subdomain convention in brandon-behring.dev/README.md](https://github.com/brandon-behring/brandon-behring.dev#subdomain-convention) for the slug rule, click-path, and registry.
+**Deployment URL convention**: each book/project under `brandon-behring.dev` follows the per-project-subdomain pattern. See [the Subdomain convention in deploy-workflows/README.md](https://github.com/brandon-behring/deploy-workflows#subdomain-convention) for the slug rule, click-path, and registry.
 
 ---
 
