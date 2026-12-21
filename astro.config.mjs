@@ -27,9 +27,10 @@
  * (virtual:book-scaffold/landing-config) — does NOT collide with .env's
  * BOOK_TITLE line (which remains as harmless tooling-config noise).
  *
- * katexMacros: skipped per upstream-first protocol. The scaffold's default
- * ssmMacros (shipped in v3.6.0) already covers what ssm content needs; add
- * book-specific macros only when content surfaces a missing one.
+ * katexMacros: the scaffold's default ssmMacros covers most of the notation.
+ * Four macros that chapters 5 and 6 use are not in it, so the pages printed
+ * them as typed, in red. They are defined below as those chapters' own
+ * notation notes give them (ch05 lines 23-24, ch06 lines 23-26).
  */
 import { defineBookConfig, academicStyle } from '@brandon_m_behring/book-scaffold-astro';
 
@@ -43,4 +44,10 @@ export default await defineBookConfig({
   styles: [academicStyle],
   output: 'static',
   routes: { chapters: true },
+  katexMacros: {
+    '\\stabfn': 'R', // stability function R(z)
+    '\\stabregion': 'S', // stability region
+    '\\hamilton': 'H', // Hamiltonian
+    '\\symform': '\\omega', // symplectic 2-form
+  },
 });
