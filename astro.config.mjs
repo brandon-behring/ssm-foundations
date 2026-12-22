@@ -10,9 +10,8 @@
  * was rebound from the legacy bare-name `ssm-foundations` Worker to the
  * person-prefixed `brandon-behring-ssm-foundations` Worker in the Cloudflare
  * dashboard on 2026-05-26 (Phase 1c Pass 2). This URL is now what OG metadata,
- * sitemaps, canonical links, and Pagefind index against. The workers.dev URL
- * (brandon-behring-ssm-foundations.brandon-m-behring.workers.dev) still
- * resolves but should be considered staging, not the public URL.
+ * sitemaps, canonical links, and Pagefind index against. The workers.dev
+ * address is turned off in wrangler.jsonc.
  *
  * routes.chapters: scaffold v4.3.0+ auto-injects both `/chapters/` index and
  * `/chapters/[...slug]/` dynamic routes. The legacy consumer-owned
