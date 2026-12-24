@@ -152,4 +152,4 @@ Substantive adoption of `testing.md` is tracked via [audit F8](audits/2026-05-25
 
 - v5 API: see [PACKAGE_DESIGN.md](https://github.com/brandon-behring/book-scaffold-astro/blob/main/PACKAGE_DESIGN.md) for the canonical contract.
 - v3→v4 migration: [`MIGRATION-v3-to-v4.md`](https://github.com/brandon-behring/book-scaffold-astro/blob/main/package/MIGRATION-v3-to-v4.md). (Not needed for this book — scaffolded fresh on v4.2.0.)
-- v4→v5 migration: [`MIGRATION-v4-to-v5.md`](https://github.com/brandon-behring/book-scaffold-astro/blob/main/package/MIGRATION-v4-to-v5.md). Done with 5.3.0 (#56): `src/content.config.ts` names the preset, and math in a figure's caption is rendered; write it there with one backslash, as in the text.
+- v4→v5 migration: [`MIGRATION-v4-to-v5.md`](https://github.com/brandon-behring/book-scaffold-astro/blob/main/package/MIGRATION-v4-to-v5.md). Done with 5.3.1 (#56): `src/content.config.ts` names the preset, and math in a figure's caption is rendered; write it there with one backslash, as in the text.
